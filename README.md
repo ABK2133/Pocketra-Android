@@ -75,7 +75,7 @@ Additional details:
 
 ### Download Pocketra
 
-- Android APK: [Download Pocketra](YOUR_GITHUB_RELEASE_DOWNLOAD_LINK)
+- Android APK: [Download Pocketra](https://github.com/ABK2133/Pocketra-Android/releases/download/v1.0.0/pocketra.apk)
 - Current Version: `v1.0.0` (update when confirmed)
 
 > Android installation requires downloading the APK and approving installation through your device's Android security settings.
@@ -108,7 +108,7 @@ The goal is simple: make managing personal finances easier and more accessible.
 
 Pocketra provides users with options to manage their accounts and personal information.
 
-- [Privacy Policy]([YOUR_PRIVACY_POLICY_URL](https://abk2133.github.io/pocketra-privacy/))
+- [Privacy Policy](https://abk2133.github.io/pocketra-privacy/)
 - [Account Deletion](https://abk2133.github.io/pocketra-privacy/delete-account/)
 
 ---
